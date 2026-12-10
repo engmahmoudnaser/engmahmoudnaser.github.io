@@ -20,7 +20,7 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$"
 f:null
 15:["$","meta","7",{"property":"og:url","content":"https://engmahmoudnaser.github.io/"}]
 16:["$","meta","8",{"property":"og:site_name","content":"Mahmoud Naser"}]
-17:["$","meta","9",{"property":"og:image","content":"https://engmahmoudnaser.github.io/og.png"}]
+17:["$","meta","9",{"property":"og:image","content":"https://engmahmoudnaser.github.io/og.png?v=2"}]
 18:["$","meta","10",{"property":"og:image:width","content":"1200"}]
 19:["$","meta","11",{"property":"og:image:height","content":"630"}]
 1a:["$","meta","12",{"property":"og:image:alt","content":"Mahmoud Naser, MEP engineer"}]
@@ -28,7 +28,7 @@ f:null
 1c:["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}]
 1d:["$","meta","15",{"name":"twitter:title","content":"Mahmoud Naser · MEP Engineer, Tendering & Estimation"}]
 1e:["$","meta","16",{"name":"twitter:description","content":"Mechanical (MEP) engineer across site execution, quantity surveying and tender pricing. HVAC, fire fighting, plumbing and medical gas, priced the way the people paying for them see it."}]
-1f:["$","meta","17",{"name":"twitter:image","content":"https://engmahmoudnaser.github.io/og.png"}]
+1f:["$","meta","17",{"name":"twitter:image","content":"https://engmahmoudnaser.github.io/og.png?v=2"}]
 20:["$","meta",null,{"name":"next-size-adjust","content":""}]
 8:300
 22:true
